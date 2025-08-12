@@ -1,0 +1,75 @@
+#box1{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(35, 180, 237);
+    /* position: relative;   */
+    top:20px;
+    position: sticky;  /*  it does behave like fixed but provide space for them */
+    
+    /* position: fixed; */
+}
+
+
+#box2{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(237, 35, 82);
+    position: absolute;  
+    top: 50px;
+    left: 50px;
+  
+
+  
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* position: fixed; */
+
+    /* position :relative;  is a CSS property that lets you move an element relative to its normal position without affecting how other elements are placed. 
+    Key Idea
+   The element still takes up the same space in the page layout.
+   You can shift it using top, right, bottom, left.
+   Other elements behave as if it never moved.
+
+   position:fixed; is a CSS property that positions an element relative to the browser window (viewport), not to any parent element.
+   Key Points
+   The element stays in the same place even when you scroll.
+   It’s always positioned relative to the viewport (browser window).
+   You set its location using top, right, bottom, and left.
+   Other elements ignore it in the page flow (it doesn’t keep space like relative does).
+
+   
+
+   position: absolute; is a CSS property that positions an element relative to its nearest positioned ancestor, not the entire page (unless no ancestor is positioned).
+    Key Points
+   If no ancestor has position: relative, absolute, or fixed, the element is positioned relative to the <html> (document body).
+   The element is removed from the normal document flow (other elements ignore it).
+   You place it using top, right, bottom, and left.
+
+
+
+
+
+position: sticky; is a CSS property that makes an element behave like relative at first but then stick to a position when you scroll — until its parent container is out of view.
+Key Points
+Before scrolling → behaves like relative (stays in normal flow).
+After scrolling past a set point → behaves like fixed (sticks to top/side) but only inside its parent.
+Needs a scrollable container or page.
+You must set at least one of top, left, right, or bottom for it to stick.
+
+static - default position of element
+    
+   
+   */

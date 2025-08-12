@@ -1,0 +1,53 @@
+
+body{
+    background-color:gray;
+    cursor: pointer;
+}
+
+.con1{
+  text-align: center;
+  border:2px solid gold;
+  background-image: url(image/img1.jpg);
+  border-radius: 5px;
+}
+.con2{
+     border:2px solid gold;
+     width: 50%;
+     border-radius: 12px;
+     margin-top: 5px;
+     background-color: white;
+     color: white;
+     transition: 1s;
+}
+.con2:hover{
+    background-image: url(image/img2.avif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: black;
+    box-shadow: 7px 7px 40px black;
+    height: 100%;
+    transition: 1s;
+}
+
+.con3{
+    border: 2px solid gold;
+    margin-top: 5px;
+    border-radius: 10px;
+    background-color: beige;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+   
+}
+
+img {
+    border-radius: 40px;
+    transition: 1s;
+
+
+}
+.conb,img:hover{
+    box-shadow: 10px 16px 40px;
+    
+}
